@@ -1,0 +1,9 @@
+{
+  "silhouette_score": 0.62,
+  "k": 3,
+  "levels": [
+    0,
+    1,
+    2
+  ]
+}
