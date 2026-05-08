@@ -57,6 +57,15 @@ outputs/*.png
 outputs/*.json
 outputs/*.html
 outputs/*.pdf
+outputs/*.log
+
+# Small runtime artifacts required by the deployed Streamlit dashboard.
+!data/raw/taxi_zone_centroids.csv
+!data/processed/viz_data_precomputed.parquet
+!models/model.pkl
+!models/scaler.pkl
+!outputs/metrics.json
+!outputs/*.png
 
 # Keep directory structure
 !data/raw/.gitkeep

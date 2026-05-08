@@ -30,6 +30,14 @@ data/raw/*.parquet
 data/processed/*.parquet
 models/*.pkl
 
+# Small runtime artifacts required by app-only cloud/container deploys.
+!data/raw/taxi_zone_centroids.csv
+!data/processed/viz_data_precomputed.parquet
+!models/model.pkl
+!models/scaler.pkl
+!outputs/metrics.json
+!outputs/*.png
+
 # IDE / editor
 .idea/
 .vscode/

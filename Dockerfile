@@ -34,6 +34,10 @@ COPY README.md     ./
 
 # Create persistent directories — these are typically volume-mounted.
 RUN mkdir -p data/raw data/processed models outputs
+COPY data/raw/taxi_zone_centroids.csv ./data/raw/
+COPY data/processed/viz_data_precomputed.parquet ./data/processed/
+COPY models/model.pkl models/scaler.pkl ./models/
+COPY outputs/metrics.json outputs/*.png ./outputs/
 
 # ── Healthcheck ────────────────────────────────────────────────────────────
 HEALTHCHECK --interval=30s --timeout=5s --start-period=15s --retries=3 \
